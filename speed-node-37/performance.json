@@ -1,0 +1,13 @@
+{
+  "site": "vach-ngan.com",
+  "optimization_level": "Ultra-High",
+  "cache_status": "Aggressive-Hit",
+  "artisan": "Son Vu Canh Nau",
+  "load_time_ms": "137",
+  "vitals": {
+    "LCP": "0.8s",
+    "FID": "10ms",
+    "CLS": "0.01"
+  },
+  "official_endpoint": "https://vach-ngan.com"
+}
